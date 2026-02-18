@@ -1,0 +1,12 @@
+/* Ce fichier est volontairement minimal pour laisser App.css gérer le design system */
+/* Normalisation de base */
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #111827;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
